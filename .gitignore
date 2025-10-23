@@ -1,0 +1,86 @@
+########################
+# General
+########################
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+########################
+# Node / TypeScript
+########################
+node_modules/
+*.tsbuildinfo
+
+########################
+# Environment
+########################
+.env
+.env.*
+*/.env
+*/.env.*
+
+########################
+# Editors
+########################
+.vscode/
+.idea/
+
+########################
+# Next.js (frontend)
+########################
+frontend/.next/
+frontend/out/
+
+########################
+# Build artifacts
+########################
+dist/
+build/
+coverage/
+coverage.json
+
+########################
+# Hardhat / TypeChain / FHEVM temp (backend)
+########################
+backend/artifacts/
+backend/cache/
+backend/coverage/
+backend/coverage.json
+backend/dist/
+backend/types/
+backend/fhevmTemp/
+# Root ignores
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+*.tmp
+.env*
+
+# Frontend (Next.js)
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/.vercel/
+frontend/coverage/
+
+# Backend (Hardhat)
+backend/artifacts/
+backend/cache/
+backend/coverage/
+backend/coverage.json
+backend/types/
+backend/dist/
+backend/fhevmTemp/
+
+# Editor/OS
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
